@@ -663,42 +663,6 @@ Potential next-generation improvements include:
 
 ---
 
-# 🎯 Portfolio Value
-
-This project was designed to demonstrate how modern AI systems can move beyond a simple chatbot architecture.
-
-Instead of:
-
-```text
-User → LLM → Response
-```
-
-the system implements:
-
-```text
-User
- ↓
-Router
- ↓
-Memory
- ↓
-RAG
- ↓
-Tools
- ↓
-Decision
- ↓
-Reflection
- ↓
-Confidence
- ↓
-Escalation / Response
-```
-
-This demonstrates practical experience with **agent orchestration, RAG, memory, tool execution, backend APIs, and production-oriented AI system design**.
-
----
-
 # 👨‍💻 Author
 
 **DEV**
@@ -706,7 +670,3 @@ This demonstrates practical experience with **agent orchestration, RAG, memory, 
 AI Engineer | Agentic AI | LLM Applications | RAG | LangGraph | Automation
 
 ---
-
-## ⭐ If you found this project interesting
-
-Give the repository a ⭐ and feel free to explore the architecture and implementation.
